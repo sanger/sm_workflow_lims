@@ -11,13 +11,13 @@ Rails.application.configure do
 
   # Full error reports are disabled.
   config.consider_all_requests_local = false
-  config.action_controller.perform_caching = true
 
   # Turn on fragment caching in view templates.
   config.action_controller.perform_caching = true
 
   # Cache assets for far-future expiry since they are all digest stamped.
   config.public_file_server.headers = { 'cache-control' => "public, max-age=#{1.year.to_i}" }
+
   # Do not fallback to assets pipeline if a precompiled asset is missed.
   config.assets.compile = false
 
@@ -26,7 +26,6 @@ Rails.application.configure do
 
   # Store uploaded files on the local file system (see config/storage.yml for options).
   config.active_storage.service = :local
-  config.action_controller.perform_caching = true
 
   # Mount Action Cable outside main process or domain.
   # config.action_cable.mount_path = nil
