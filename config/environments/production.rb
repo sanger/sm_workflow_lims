@@ -11,6 +11,7 @@ Rails.application.configure do
 
   # Full error reports are disabled.
   config.consider_all_requests_local = false
+  config.action_controller.perform_caching = true
 
   # Turn on fragment caching in view templates.
   config.action_controller.perform_caching = true
@@ -25,6 +26,7 @@ Rails.application.configure do
 
   # Store uploaded files on the local file system (see config/storage.yml for options).
   config.active_storage.service = :local
+  config.action_controller.perform_caching = true
 
   # Mount Action Cable outside main process or domain.
   # config.action_cable.mount_path = nil
