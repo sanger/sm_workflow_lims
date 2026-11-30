@@ -39,7 +39,7 @@ jobs:
           install-dependencies: true
 
       - name: Additional setup
-        run: bin/setup --skip-server
+        run: bin/setup
 
       - name: Run rspec
         run: bundle exec rspec
