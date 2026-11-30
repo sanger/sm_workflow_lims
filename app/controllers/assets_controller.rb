@@ -36,6 +36,6 @@ class AssetsController < ApplicationController
   end
 
   def assets_to_be_updated
-    @assets ||= Asset.find(params.expect(:assets).keys)
+    @assets ||= Asset.find(params.require(:assets).keys)
   end
 end
