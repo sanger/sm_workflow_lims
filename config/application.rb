@@ -20,7 +20,7 @@ module SmWorkflowLims
     # config.i18n.load_path += Dir[Rails.root.join('my', 'locales', '*.{rb,yml}').to_s]
     # config.i18n.default_locale = :de
 
-    config.load_defaults 8.0
+    config.load_defaults 8.1
 
     config.mailer = YAML.load_file(Rails.root.join('config/mailer.yml').to_s)[Rails.env]
     config.autoload_paths += %W[#{config.root}/lib/utils]
