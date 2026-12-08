@@ -1,5 +1,5 @@
 class BatchesController < ApplicationController
-  before_action :batch, only: %i[show update remove]
+  before_action :batch, only: %i[show update]
 
   def show
     @presenter = BatchPresenter::Show.new(batch)
