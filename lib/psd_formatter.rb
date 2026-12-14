@@ -1,7 +1,6 @@
 # frozen_string_literal: true
 
 require 'syslog/logger'
-require 'ostruct'
 
 class PsdFormatter < Syslog::Logger::Formatter
   LINE_FORMAT = "(thread-%s) [%s] %5s -- : %s\n"
