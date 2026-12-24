@@ -112,7 +112,7 @@ GEM
       activerecord (>= 5.a)
       database_cleaner-core (~> 2.0.0)
     database_cleaner-core (2.0.1)
-    date (3.6.0)
+    date (3.7.1)
     diff-lcs (1.6.2)
     drb (2.3.0)
     erb (6.1.0)
@@ -168,7 +168,7 @@ GEM
       prism (>= 1.5, < 3)
     mysql2 (0.5.7)
       bigdecimal
-    net-imap (0.6.8)
+    net-imap (0.6.9)
       date
       net-protocol
     net-pop (0.1.2)
